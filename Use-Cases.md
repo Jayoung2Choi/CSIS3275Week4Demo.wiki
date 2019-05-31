@@ -1,1 +1,3 @@
 ...
+
+https://raw.githubusercontent.com/Jayoung2Choi/CSIS3275Week4Demo/master/doc/Penguins.jpg
